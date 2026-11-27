@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "ebreen.bootlegger",
+  "name": "Bootlegger Crate",
+  "version": "1.0.0",
+  "author": "ebreen",
+  "license": "MIT",
+  "description": "King Gizzard & The Lizard Wizard Bootlegger tour deck: Nonagon mark, active pressing pill, and interactive 10-show Record Crate switcher.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Bootlegger",
+    "description": "K.G.L.W. Bootlegger Tour Crate: left = browse 10 live pressings, right = random pressing, middle = next pressing",
+    "category": "System",
+    "aliases": [
+      "bootlegger",
+      "kglw",
+      "theme",
+      "crate"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "left",
+    "defaults": {},
+    "schema": []
+  }
+}

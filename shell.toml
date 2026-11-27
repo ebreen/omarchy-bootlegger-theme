@@ -1,0 +1,155 @@
+# K.G.L.W. Bootlegger — Live At Red Rocks '22 (KGLW-BL-01)
+# Vinyl-press ink glass, screenprint paper typography, dual spot-ink accents.
+
+[desktop]
+style = "bootlegger"
+
+[bootlegger]
+stop = "red-rocks-22"
+catalog = "KGLW-BL-01"
+label = "RED ROCKS ’22"
+title = "Live At Red Rocks ’22"
+artist = "Jason Galea"
+venue = "Red Rocks Amphitheatre · Oct–Nov 2022"
+tagline = "NONAGON INFINITY OPENS THE DOOR"
+accent2 = "#ff4fc3"
+wax = "#ffe145"
+
+[bar]
+background = "#07080a"
+background-alpha = 0.76
+text = "#f1ede3"
+active = "#ffe145"
+size-horizontal = 30
+size-vertical = 32
+scale-with-font = false
+
+[font]
+base-size = 13
+
+[spacing]
+scale = 0.9231
+scale-with-font = true
+control-height = 30
+popup-row-height = 30
+panel-padding = 18
+popup-padding = 12
+row-padding-x = 12
+control-padding-x = 12
+control-padding-y = 7
+
+[hyprland]
+active-border = "#42f56c #ff4fc3 135deg"
+active-border-foreground = "#f1ede3"
+
+[controls]
+normal-color = "#f1ede3"
+normal-fill-alpha = 0.05
+normal-border = "#f1ede3"
+normal-border-width = 1
+normal-border-alpha = 0.12
+hover-cursor-color = "#f1ede3"
+hover-cursor-fill-alpha = 0.095
+hover-cursor-border = "#42f56c"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.36
+focus-color = "#42f56c"
+focus-fill-alpha = 0.11
+focus-border = "#42f56c"
+focus-border-width = 1
+focus-border-alpha = 0.80
+selected-color = "#42f56c"
+selected-fill-alpha = 0.15
+selected-border = "#42f56c"
+selected-border-width = 1
+selected-border-alpha = 0.52
+pressed-fill-alpha = 0.24
+selection-color = "#42f56c"
+selection-fill-alpha = 0.28
+
+[popups]
+background = "#0e1015"
+background-alpha = 0.86
+text = "#f1ede3"
+border = "#42f56c"
+border-alpha = 0.24
+border-width = 1
+
+[tooltip]
+background = "#0e1015"
+background-alpha = 0.95
+text = "#f1ede3"
+border = "#42f56c"
+border-alpha = 0.28
+border-width = 1
+
+[notifications]
+background = "#0e1015"
+background-alpha = 0.88
+text = "#f1ede3"
+border = "#42f56c"
+border-alpha = 0.30
+border-width = 1
+countdown = "#42f56c"
+
+[launcher]
+background = "#0e1015"
+background-alpha = 0.88
+text = "#f1ede3"
+border = "#42f56c"
+border-alpha = 0.26
+border-width = 1
+scrim = "#040507"
+scrim-alpha = 0.42
+selected-background = "#42f56c"
+selected-background-alpha = 0.16
+selected-text = "#ffffff"
+selected-border = "#42f56c"
+selected-border-alpha = 0.55
+
+[menu]
+background = "#0e1015"
+background-alpha = 0.88
+text = "#f1ede3"
+border = "#42f56c"
+border-alpha = 0.26
+border-width = 1
+scrim = "#040507"
+scrim-alpha = 0.42
+selected-background = "#42f56c"
+selected-background-alpha = 0.16
+selected-text = "#ffffff"
+selected-border = "#42f56c"
+selected-border-alpha = 0.55
+
+[polkit]
+background = "#0e1015"
+background-alpha = 0.94
+text = "#f1ede3"
+text-error = "#ff5e6c"
+border = "#42f56c"
+border-error = "#ff5e6c"
+border-alpha = 0.28
+scrim = "#040507"
+scrim-alpha = 0.58
+accent = "#42f56c"
+
+[lock]
+background = "#0e1015"
+background-alpha = 0.62
+text = "#f1ede3"
+placeholder = "#878b96"
+text-error = "#ff5e6c"
+border = "#f1ede3"
+border-active = "#42f56c"
+border-error = "#ff5e6c"
+border-alpha = 0.30
+selection = "#42f56c"
+selection-alpha = 0.30
+
+[image-picker]
+text = "#f1ede3"
+selected-border = "#42f56c"
+selected-border-alpha = 1.0
+unselected-border = "#f1ede3"
+unselected-border-alpha = 0.20
