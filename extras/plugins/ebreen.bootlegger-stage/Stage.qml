@@ -81,23 +81,22 @@ Item {
     onActiveChanged: if (active) stopsFile.reload()
     Component.onCompleted: if (active) stopsFile.reload()
 
-    // React organically to Hyprland desktop activity
+    // Gentle, calm response to desktop events (modulates warmth/glow, never jerks flow)
     Connections {
         target: Hyprland
         enabled: root.active
         function onRawEvent(e) {
             var name = e.name
-            if (name === "openwindow" || name === "closewindow") root.bump(0.14)
-            else if (name === "workspacev2") root.bump(0.08)
-            else if (name === "activewindowv2") root.bump(0.03)
+            if (name === "openwindow" || name === "closewindow") root.bump(0.06)
+            else if (name === "workspacev2") root.bump(0.03)
         }
     }
 
     Timer {
-        interval: 8000
+        interval: 1500
         repeat: true
-        running: root.active && !root.idle
-        onTriggered: root.energy = Math.max(0.16, root.energy * 0.94)
+        running: root.active && !root.idle && root.energy > 0.185
+        onTriggered: root.energy = Math.max(0.18, root.energy * 0.96)
     }
 
     Timer {

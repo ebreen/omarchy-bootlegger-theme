@@ -28,19 +28,20 @@ PanelWindow {
     readonly property bool running: !fullscreen && !(stage && (stage.idle || stage.paused))
 
     property real energy: stage ? stage.energy : 0.18
-    Behavior on energy { NumberAnimation { duration: 1400; easing.type: Easing.OutCubic } }
+    Behavior on energy { NumberAnimation { duration: 2400; easing.type: Easing.InOutQuad } }
 
     property real pulse: stage ? stage.pulseLevel : 0.0
-    Behavior on pulse { NumberAnimation { duration: 900; easing.type: Easing.OutCubic } }
+    Behavior on pulse { NumberAnimation { duration: 1400; easing.type: Easing.OutCubic } }
 
     property real clock: 12.0 + screenIndex * 47.0
 
-    // Single 20 fps clock drives the cached 3/4-res shader -> minimal GPU cost.
+    // Integrate monotonic shader phase at 20 fps so speed shifts are always
+    // continuous and never jump or reverse the oil-plate flow.
     Timer {
         interval: 50
         repeat: true
         running: win.running
-        onTriggered: win.clock += 0.05
+        onTriggered: win.clock += 0.05 * (0.13 + win.energy * 0.05)
     }
 
     readonly property var sv: Color.shellValues
