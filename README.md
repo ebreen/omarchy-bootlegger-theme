@@ -4,7 +4,7 @@ A dark screenprint and vinyl-gatefold theme for [Omarchy](https://omarchy.org), 
 
 Deep vinyl-press ink surfaces (`#0a0b0e`), warm archival poster-paper typography (`#f1ede3`), WCAG AA+ spot-ink accents led by Red Rocks '22 Acid Green (`#42f56c`), Magenta Mountain (`#ff4fc3`), and Bootlegger Canary (`#ffe145`), and **10 curated 1920×1080 screenprint vinyl-gatefold wallpapers** featuring official live bootleg cover art.
 
-![Bootlegger theme preview — Live At Red Rocks '22](screenshots/preview.webp)
+![Bootlegger theme preview — Live At Red Rocks '22](preview.png)
 
 ---
 
@@ -41,37 +41,15 @@ Cycle through all 10 included live tour gatefold wallpapers anytime with `omarch
 
 ---
 
-## Optional Extras: Live Record Crate & Liquid-Light Projector
+## Optional Companion Plugins
 
-The base theme works out of the box via `omarchy theme install` with zero scripts.
+Looking for the interactive **Record Crate bar switcher**, **Liquid-Light GLSL projector**, and live 10-pressing re-inker CLI? Those live in a separate companion repository:
 
-If you also want the **interactive Quickshell companion suite** (Omarchy 4.5+):
-
-- **Record Crate bar deck (`ebreen.bootlegger`)** — Nonagon mark + active pressing pill in the top bar. Left-click opens a 10-show visual cover-art crate that **dynamically re-inks your entire desktop** (palette, animated border gradient, terminals, GTK, wallpaper, and shader) to match whichever live show you press. Right-click shuffles; middle-click cycles next.
-- **Liquid-Light overhead projector (`ebreen.bootlegger-stage`)** — GPU-budgeted translucent GLSL oil-plate caustic shader layered gently over the gatefold wallpaper (3/4-res cached layer, 20 fps clock, pauses automatically on fullscreen/idle, zero overhead in any other theme) plus a brief vinyl obi-strip pressing stamp on stop switches.
-- **CLI switcher (`bootlegger-switch`)** — `bootlegger-switch berlin-25`, `--next`, `--random`, `--list`.
-
-| Full Vinyl Gatefold + Liquid Lights | Record Crate Bar Popup | Live Re-Inking (`berlin-25`) |
-|---|---|---|
-| ![Bootlegger Gatefold Stage](screenshots/stage.webp) | ![Bootlegger Record Crate](screenshots/crate.webp) | ![Bootlegger Berlin '25](screenshots/berlin.webp) |
-
-Install the optional extras after cloning/installing the theme:
-
-```bash
-~/.config/omarchy/themes/bootlegger/extras/install-extras.sh
-omarchy theme set bootlegger
-omarchy restart shell
-```
-
-Uninstall the optional extras cleanly anytime:
-
-```bash
-~/.config/omarchy/themes/bootlegger/extras/install-extras.sh --remove
-```
+→ [ebreen/omarchy-bootlegger-extras](https://github.com/ebreen/omarchy-bootlegger-extras)
 
 ---
 
 ## Credits & License
 
-- Theme code, palette architecture, wallpaper composer, and Quickshell plugins: **MIT License** (see [LICENSE](LICENSE)).
+- Theme palette, surfaces, and wallpaper compositions: **MIT License** (see [LICENSE](LICENSE)).
 - Live cover artwork sourced from the **King Gizzard & The Lizard Wizard Official Bootlegger** program ([kinggizzardandthelizardwizard.com/bootlegger](https://kinggizzardandthelizardwizard.com/bootlegger)), openly released for bootleggers and fans to remix and share. Original cover art by **Jason Galea**, **Amy Jean**, and **Ernie Houk**.
